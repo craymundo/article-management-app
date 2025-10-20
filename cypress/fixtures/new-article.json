@@ -1,0 +1,24 @@
+{
+  "id": "3",
+  "title": "My New Article",
+  "content": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"\",\"text\":\"This is the main content of the article with some formatting.\",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+  "excerpt": "This is a test article excerpt",
+  "author": "John Doe",
+  "category": {
+    "id": "1",
+    "name": "Technology",
+    "description": "Tech articles"
+  },
+  "subcategory": {
+    "id": "1-1",
+    "name": "Web Development",
+    "description": "Web dev articles",
+    "categoryId": "1"
+  },
+  "rating": 0,
+  "isFavorite": false,
+  "createdAt": "2024-01-15T00:00:00Z",
+  "updatedAt": "2024-01-15T00:00:00Z",
+  "publishedAt": "2024-01-15T00:00:00Z",
+  "tags": ["react", "javascript"]
+}

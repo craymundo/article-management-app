@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Getting Started with React",
+      "content": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"\",\"text\":\"React is a powerful JavaScript library for building user interfaces.\",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+      "excerpt": "Learn the basics of React development",
+      "author": "John Doe",
+      "category": {
+        "id": "1",
+        "name": "Technology",
+        "description": "Tech articles"
+      },
+      "subcategory": {
+        "id": "1-1",
+        "name": "Web Development",
+        "description": "Web dev articles",
+        "categoryId": "1"
+      },
+      "rating": 4.5,
+      "isFavorite": false,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z",
+      "publishedAt": "2024-01-01T00:00:00Z",
+      "tags": ["react", "javascript", "frontend"]
+    },
+    {
+      "id": "2",
+      "title": "Advanced TypeScript Patterns",
+      "content": "{\"root\":{\"children\":[{\"children\":[{\"detail\":0,\"format\":0,\"mode\":\"normal\",\"style\":\"\",\"text\":\"TypeScript provides powerful type system features.\",\"type\":\"text\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"paragraph\",\"version\":1}],\"direction\":null,\"format\":\"\",\"indent\":0,\"type\":\"root\",\"version\":1}}",
+      "excerpt": "Explore advanced TypeScript patterns and techniques",
+      "author": "Jane Smith",
+      "category": {
+        "id": "1",
+        "name": "Technology",
+        "description": "Tech articles"
+      },
+      "subcategory": {
+        "id": "1-2",
+        "name": "Programming",
+        "description": "Programming articles",
+        "categoryId": "1"
+      },
+      "rating": 4.8,
+      "isFavorite": true,
+      "createdAt": "2024-01-02T00:00:00Z",
+      "updatedAt": "2024-01-02T00:00:00Z",
+      "publishedAt": "2024-01-02T00:00:00Z",
+      "tags": ["typescript", "programming", "patterns"]
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 10,
+    "total": 2,
+    "totalPages": 1
+  }
+}

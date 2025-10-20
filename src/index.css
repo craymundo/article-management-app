@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+  }
+}
+
+@layer components {
+  .lexical-renderer {
+    @apply text-gray-900 dark:text-gray-100;
+  }
+  
+  .lexical-renderer p {
+    @apply mb-4 leading-relaxed;
+  }
+  
+  .lexical-renderer h1,
+  .lexical-renderer h2,
+  .lexical-renderer h3,
+  .lexical-renderer h4,
+  .lexical-renderer h5,
+  .lexical-renderer h6 {
+    @apply font-bold mb-3 mt-6 text-gray-900 dark:text-white;
+  }
+  
+  .lexical-renderer h1 {
+    @apply text-3xl;
+  }
+  
+  .lexical-renderer h2 {
+    @apply text-2xl;
+  }
+  
+  .lexical-renderer h3 {
+    @apply text-xl;
+  }
+  
+  .lexical-renderer ul,
+  .lexical-renderer ol {
+    @apply mb-4 pl-6;
+  }
+  
+  .lexical-renderer li {
+    @apply mb-2;
+  }
+  
+  .lexical-renderer blockquote {
+    @apply border-l-4 border-blue-500 pl-4 italic mb-4 text-gray-700 dark:text-gray-300;
+  }
+  
+  .lexical-renderer code {
+    @apply bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded text-sm font-mono;
+  }
+  
+  .lexical-renderer pre {
+    @apply bg-gray-100 dark:bg-gray-700 p-4 rounded-lg overflow-x-auto mb-4;
+  }
+  
+  .lexical-renderer pre code {
+    @apply bg-transparent p-0;
+  }
+  
+  .lexical-renderer strong {
+    @apply font-semibold;
+  }
+  
+  .lexical-renderer em {
+    @apply italic;
+  }
+  
+  .lexical-renderer u {
+    @apply underline;
+  }
+  
+  .lexical-renderer s {
+    @apply line-through;
+  }
+}
